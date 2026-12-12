@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08111f"/>
+      <stop offset="1" stop-color="#111a2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6fe7ff"/>
+      <stop offset="1" stop-color="#a78cff"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .title{font:700 30px "Microsoft YaHei","Noto Sans SC",sans-serif;fill:#f2f8ff}
+      .sub{font:400 13px "Microsoft YaHei","Noto Sans SC",sans-serif;fill:#8fa6c0}
+      .h{font:700 15px "Microsoft YaHei","Noto Sans SC",sans-serif;fill:#e8f6ff}
+      .t{font:400 12px "Microsoft YaHei","Noto Sans SC",sans-serif;fill:#c2d3e8}
+      .s{font:400 11px "Microsoft YaHei","Noto Sans SC",sans-serif;fill:#8fa6c0}
+      .mono{font:400 10px ui-monospace,Consolas,monospace;fill:#6fe7ff;letter-spacing:.08em}
+      .box{fill:rgba(17,29,48,.9);stroke:rgba(120,180,255,.25);stroke-width:1.2}
+      .role{fill:rgba(20,36,58,.95);stroke:rgba(120,220,255,.35);stroke-width:1.2}
+      .human{fill:rgba(60,40,90,.35);stroke:rgba(190,160,255,.55);stroke-width:1.4}
+      .line{stroke:rgba(120,220,255,.45);stroke-width:1.4;fill:none;marker-end:url(#arrow)}
+      .line2{stroke:rgba(190,160,255,.5);stroke-width:1.4;fill:none;marker-end:url(#arrow2)}
+    </style>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#6fe7ff"/>
+    </marker>
+    <marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#b9a6ff"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <circle cx="1080" cy="80" r="160" fill="#6fe7ff" opacity=".05"/>
+  <circle cx="120" cy="700" r="180" fill="#a78cff" opacity=".06"/>
+
+  <text x="56" y="64" class="title">智能组织 · 角色 / 交接 / 人机边界</text>
+  <text x="56" y="90" class="sub">角色契约不是岗位表；交接必须有产物；人只保留承诺与例外</text>
+
+  <!-- role column -->
+  <text x="56" y="140" class="mono">ROLE CONTRACTS</text>
+  <text x="56" y="160" class="h">谁接、交什么、谁拍板</text>
+
+  <g>
+    <rect x="56" y="184" width="270" height="82" rx="12" class="role"/>
+    <text x="76" y="210" class="h">客服官</text>
+    <text x="76" y="232" class="t">接：客户消息 / 询价 / 售后</text>
+    <text x="76" y="250" class="t">交：回复 · 需求摘要 · 跟进</text>
+    <text x="282" y="210" class="mono">AI</text>
+  </g>
+  <g>
+    <rect x="56" y="280" width="270" height="82" rx="12" class="role"/>
+    <text x="76" y="306" class="h">交付官</text>
+    <text x="76" y="328" class="t">接：已确认范围 / 环境</text>
+    <text x="76" y="346" class="t">交：计划 · 变更单 · 验收</text>
+    <text x="282" y="306" class="mono">AI</text>
+  </g>
+  <g>
+    <rect x="56" y="376" width="270" height="82" rx="12" class="role"/>
+    <text x="76" y="402" class="h">研究官</text>
+    <text x="76" y="424" class="t">接：问题 / 假设 / 外部对象</text>
+    <text x="76" y="442" class="t">交：一页结论 + 证据</text>
+    <text x="282" y="402" class="mono">AI</text>
+  </g>
+  <g>
+    <rect x="56" y="472" width="270" height="82" rx="12" class="role"/>
+    <text x="76" y="498" class="h">运维官</text>
+    <text x="76" y="520" class="t">接：异常 / 发布 / 备份</text>
+    <text x="76" y="538" class="t">交：时间线 · 回滚点 · 复盘</text>
+    <text x="282" y="498" class="mono">AI</text>
+  </g>
+  <g>
+    <rect x="56" y="568" width="270" height="76" rx="12" class="role"/>
+    <text x="76" y="594" class="h">设计 / 内容官</text>
+    <text x="76" y="616" class="t">接：brief / 渠道 / 边界</text>
+    <text x="76" y="634" class="t">交：素材包 · 发布清单</text>
+    <text x="282" y="594" class="mono">AI</text>
+  </g>
+
+  <!-- handoff column -->
+  <text x="380" y="140" class="mono">HANDOFF ARTIFACTS</text>
+  <text x="380" y="160" class="h">不是「我说完了」，是「有东西可验」</text>
+
+  <g>
+    <rect x="380" y="184" width="330" height="106" rx="12" class="box"/>
+    <text x="400" y="210" class="h">需求摘要</text>
+    <text x="400" y="232" class="t">客户原话 · 范围 · 时间 · 预算</text>
+    <text x="400" y="250" class="t">待确认项 · 验收人</text>
+    <text x="400" y="272" class="s">客服官 → 交付官</text>
+  </g>
+  <g>
+    <rect x="380" y="306" width="330" height="106" rx="12" class="box"/>
+    <text x="400" y="332" class="h">一页结论</text>
+    <text x="400" y="354" class="t">它是什么 / 能不能用 / 成本 / 坑</text>
+    <text x="400" y="372" class="t">来源 · 日期 · 不适用条件</text>
+    <text x="400" y="394" class="s">研究官 → 决策人</text>
+  </g>
+  <g>
+    <rect x="380" y="428" width="330" height="106" rx="12" class="box"/>
+    <text x="400" y="454" class="h">变更单 + 回滚点</text>
+    <text x="400" y="476" class="t">改什么 / 最坏会怎样 / 谁回滚</text>
+    <text x="400" y="494" class="t">监控项 · 验收标准</text>
+    <text x="400" y="516" class="s">交付官 → 运维官</text>
+  </g>
+  <g>
+    <rect x="380" y="550" width="330" height="94" rx="12" class="box"/>
+    <text x="400" y="576" class="h">素材包 + 授权</text>
+    <text x="400" y="598" class="t">文件 · 尺寸 · 来源 · 渠道</text>
+    <text x="400" y="616" class="t">授权范围 · 发布检查</text>
+    <text x="400" y="636" class="s">设计/内容官 → 发布人</text>
+  </g>
+
+  <path class="line" d="M326 225 H380"/>
+  <path class="line" d="M326 321 H380"/>
+  <path class="line" d="M326 417 H380"/>
+  <path class="line" d="M326 513 H380"/>
+  <path class="line" d="M326 606 H380"/>
+
+  <!-- human column -->
+  <text x="760" y="140" class="mono">HUMAN SEAT</text>
+  <text x="760" y="160" class="h">人的位置：承诺与例外</text>
+
+  <rect x="760" y="184" width="384" height="460" rx="16" class="human"/>
+  <text x="784" y="216" class="h">老板席（人）</text>
+  <text x="784" y="240" class="t">把判断、承诺、验收留给人</text>
+
+  <g>
+    <rect x="784" y="264" width="336" height="76" rx="10" fill="rgba(255,255,255,.04)" stroke="rgba(190,160,255,.25)"/>
+    <text x="802" y="290" class="t">价格 / 折扣 / 付款方式</text>
+    <text x="802" y="312" class="s">AI 可以起草，人签字</text>
+  </g>
+  <g>
+    <rect x="784" y="352" width="336" height="76" rx="10" fill="rgba(255,255,255,.04)" stroke="rgba(190,160,255,.25)"/>
+    <text x="802" y="378" class="t">合同 / 承诺 / 新范围</text>
+    <text x="802" y="400" class="s">只有人能承担对外责任</text>
+  </g>
+  <g>
+    <rect x="784" y="440" width="336" height="76" rx="10" fill="rgba(255,255,255,.04)" stroke="rgba(190,160,255,.25)"/>
+    <text x="802" y="466" class="t">例外 / 投诉 / 风险</text>
+    <text x="802" y="488" class="s">异常升级不是失败，是归位</text>
+  </g>
+  <g>
+    <rect x="784" y="528" width="336" height="76" rx="10" fill="rgba(255,255,255,.04)" stroke="rgba(190,160,255,.25)"/>
+    <text x="802" y="554" class="t">验收 / 复盘 / 边界修订</text>
+    <text x="802" y="576" class="s">看结果，不看热闹</text>
+  </g>
+
+  <path class="line2" d="M710 320 H784"/>
+  <path class="line2" d="M710 500 H784"/>
+  <path class="line2" d="M710 600 H784"/>
+
+  <!-- bottom layers -->
+  <rect x="56" y="692" width="1090" height="44" rx="10" fill="rgba(15,25,42,.9)" stroke="rgba(120,180,255,.18)"/>
+  <text x="76" y="719" class="mono">MEMORY</text>
+  <text x="160" y="719" class="t">项目记忆 / 角色记忆 / 组织记忆：可搬、可查、可删除</text>
+  <text x="620" y="719" class="mono">ACCEPTANCE</text>
+  <text x="730" y="719" class="t">可观察产物 · 验收人 · 失败信号 · 谁签字</text>
+
+  <text x="56" y="756" class="s">公开版 · 只给角色契约与判断框架；不含实现、参数、客户数据或内部运行件。历史代码为 2026-10 示例，不追现役。</text>
+</svg>
